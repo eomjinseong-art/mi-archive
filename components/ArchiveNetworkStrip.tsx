@@ -54,6 +54,14 @@ export function ArchiveNetworkStrip({ medium }: { medium: NetworkMedium }) {
             {site.label}
           </a>
         ))}
+        <a
+          href={`https://nadoo-motorcycle.vercel.app/?utm_source=mi-archive&utm_medium=${medium}&utm_campaign=nadoo-motorcycle`}
+          className={linkClass}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          나두모터사이클
+        </a>
       </div>
     </nav>
   );
