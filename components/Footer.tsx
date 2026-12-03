@@ -1,6 +1,7 @@
 import { CoupangBanner } from "@/components/CoupangBanner";
 import Link from "next/link";
 import { ArchiveNetworkStrip } from "@/components/ArchiveNetworkStrip";
+import { TrafficLightPromo } from "@/components/TrafficLightPromo";
 import { AUTOPIX_LABEL, FAN_DISCLAIMER, autopixUrl } from "@/lib/site";
 
 const OFFICIAL_CHANNEL = "https://www.youtube.com/@MissionImpossible";
@@ -50,6 +51,7 @@ export function Footer() {
             자동차 용품 · {AUTOPIX_LABEL}
           </a>
         </p>
+        <TrafficLightPromo />
       </div>
     </footer>
   );
